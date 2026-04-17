@@ -36,6 +36,8 @@ Ensure MongoDB is running locally on port 27017
 
 Start the server using node server.js (Initial run will seed the default credentials)
 
+preview - https://sarthakbansalgit.github.io/ansh_repo/
+
 Navigate to the frontend directory and run npm install
 
 Launch the application using npm start
